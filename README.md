@@ -17,3 +17,6 @@ git log
 git log --oneline
 
 git rm --cached <файл>
+
+git add .
+git commit -m "Add all project"
