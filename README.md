@@ -20,3 +20,8 @@ git rm --cached <файл>
 
 git add .
 git commit -m "Add all project"
+
+git checkout b709152
+
+git branch
+git checkout main
