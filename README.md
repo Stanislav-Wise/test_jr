@@ -15,3 +15,5 @@ git commit -m "Initial project"
 
 git log
 git log --oneline
+
+git rm --cached <файл>
