@@ -7,3 +7,4 @@ z = x + y
 
 print(f' Ответ: {z}')
 
+new_number = 123
