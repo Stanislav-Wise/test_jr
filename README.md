@@ -52,4 +52,4 @@ git branch
 git checkout main
 
 # Ссылка на github
-github.com
+https://github.com

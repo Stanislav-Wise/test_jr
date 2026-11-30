@@ -5,6 +5,6 @@ x = 100
 y = 7
 z = x + y
 
-print(f' Ответ: {z}')
+print(f' Наш Ответ: {z}')
 
 new_number = 123
