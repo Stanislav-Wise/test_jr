@@ -8,3 +8,8 @@ z = x + y
 print(f' Наш Ответ: {z}')
 
 new_number = 123
+
+print(789)
+print(z)
+print(y)
+print(x)
